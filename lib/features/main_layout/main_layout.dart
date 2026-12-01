@@ -39,15 +39,13 @@ class _MainLayoutState extends State<MainLayout> {
       selectedIndex = tappedIndex;
     });
   }
-  Widget get _buildBottomNavBar=>
-      BottomNavigationBar(
+  Widget get _buildBottomNavBar=> BottomNavigationBar(
 
         currentIndex: selectedIndex,
         onTap: _onTab,
 
         items: [
-          BottomNavigationBarItem(
-              icon: _buildIcon(icon: IconAssets.quran, isSelected: selectedIndex == 0),label: "Quran"),
+          BottomNavigationBarItem(icon: _buildIcon(icon: IconAssets.quran, isSelected: selectedIndex == 0),label: "Quran"),
           BottomNavigationBarItem(icon: _buildIcon(icon: IconAssets.hadith, isSelected: selectedIndex == 1),label: "Hadith"),
           BottomNavigationBarItem(icon: _buildIcon(icon: IconAssets.sebha, isSelected: selectedIndex == 2),label: "Sebha"),
           BottomNavigationBarItem(icon:_buildIcon(icon: IconAssets.radio, isSelected: selectedIndex == 3),label: "Radio"),
@@ -60,7 +58,7 @@ class _MainLayoutState extends State<MainLayout> {
 
   Widget _buildIcon({required bool isSelected, required String icon}){
 
-    return isSelected ?   Container(
+    return isSelected ?  Container(
       padding: EdgeInsets.symmetric(vertical: 6, horizontal: 20),
         decoration: BoxDecoration(
          color: ColorsManager.black.withOpacity(0.5),

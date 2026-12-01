@@ -14,7 +14,6 @@ appBarTheme: AppBarTheme(
 ),
     scaffoldBackgroundColor: ColorsManager.black,
     bottomNavigationBarTheme: BottomNavigationBarThemeData(
-
       backgroundColor: ColorsManager.gold,
       type: BottomNavigationBarType.fixed,
       selectedItemColor: ColorsManager.white,

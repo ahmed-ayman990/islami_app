@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:quran_app_abbas/core/sources/colors_manager.dart';
 
 class VerseItem extends StatelessWidget {
-   VerseItem({super.key, required this.verse});
-String verse;
+  const VerseItem({super.key, required this.verse});
+  final String verse;
   @override
   Widget build(BuildContext context) {
     return Container(

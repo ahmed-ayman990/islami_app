@@ -1,3 +1,14 @@
+runCatching {
+    val pe = Class.forName("java.lang.ProcessEnvironment")
+    val getField = { name: String -> pe.getDeclaredField(name).apply { isAccessible = true } }
+    
+    val env = getField("theEnvironment").get(null) as? MutableMap<String, String>
+    env?.remove("ANDROID_PREFS_ROOT")
+    
+    val ciEnv = getField("theCaseInsensitiveEnvironment").get(null) as? MutableMap<String, String>
+    ciEnv?.remove("ANDROID_PREFS_ROOT")
+}
+
 pluginManagement {
     val flutterSdkPath = run {
         val properties = java.util.Properties()

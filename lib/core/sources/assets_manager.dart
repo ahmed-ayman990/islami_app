@@ -1,5 +1,6 @@
-  const String base = "assets/images/";
-class ImageAssets{
+const String base = "assets/images/";
+
+class ImageAssets {
   static const String splashLogo = "${base}splash.png";
   static const String brandingImage = "${base}branding_image.png";
   static const String quranTabBg = "${base}quran_tab_bg.png";
@@ -10,11 +11,15 @@ class ImageAssets{
   static const String imgRightCorner = "${base}img_right_corner.png";
   static const String imgBottomDecoration = "${base}img_bottom_decoration.png";
   static const String hadithTabBg = "${base}hadith_tab_bg.png";
+
+  static const String onboarding1 = "${base}onboarding_1.png";
+  static const String onboarding2 = "${base}onboarding_2.png";
+  static const String onboarding3 = "${base}onboarding_3.png";
+  static const String onboarding4 = "${base}onboarding_4.png";
+  static const String onboarding5 = "${base}onboarding_5.png";
 }
 
-
-
-class IconAssets{
+class IconAssets {
   static const String quran = "${base}quran_ic.png";
   static const String hadith = "${base}hadith_ic.png";
   static const String sebha = "${base}sebha_ic.png";
